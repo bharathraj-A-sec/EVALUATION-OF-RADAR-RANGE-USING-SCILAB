@@ -24,10 +24,13 @@ range at which a radar can detect a target.
 8. Display the Output: Display the maximum radar detection range in metres or kilometres.
 
 9. Verify the Result: Analyse the output and study the effect of different radar parameters on the maximum detection range.
-# TABULATION 
+
 
 # MODEL GRAPH 
+<img width="395" height="442" alt="image" src="https://github.com/user-attachments/assets/eb138a21-0076-4b86-86fa-7d85e15fc3e2" />
 
-# CALCULATION 
+<img width="403" height="225" alt="image" src="https://github.com/user-attachments/assets/7330eb24-e105-4c00-9063-29d290d3441f" />
+
 
 # RESULT
+thus the of Radar Range using SCILAB: This experiment involves simulating the radar range equation using SCILAB to calculate the maximum detection range of a target based on transmitted power, antenna gain, target radar cross-section, and receiver sensitivity. It helps understand the factors affecting radar detection range and performance.
